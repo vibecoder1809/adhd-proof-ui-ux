@@ -34,7 +34,13 @@ adhd-proof-ui-ux/
 
 ## Install
 
-**Claude Code:** copy this folder to `~/.claude/skills/adhd-proof-ui-ux/` (for all your projects) or to `<project>/.claude/skills/adhd-proof-ui-ux/` (for one project). Claude picks it up when you build or review UI, or when you say things like "this looks cluttered" or "make it look premium".
+**Claude Code:**
+
+```bash
+git clone https://github.com/vibecoder1809/adhd-proof-ui-ux ~/.claude/skills/adhd-proof-ui-ux
+```
+
+Or copy this folder to `~/.claude/skills/adhd-proof-ui-ux/` (for all your projects) or to `<project>/.claude/skills/adhd-proof-ui-ux/` (for one project). Claude picks it up when you build or review UI, or when you say things like "this looks cluttered" or "make it look premium".
 
 **Claude apps:** install the packaged `adhd-proof-ui-ux.skill` file from where you manage your skills.
 
